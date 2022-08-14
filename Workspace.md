@@ -1,14 +1,14 @@
 # Workspace
 
-The Learn Tool application consists of different spaces, and you can navigate between the spaces using the lateral navigation bar.
-
 After the first login, you are redirected to the Workspaces page. This page will be empty if you have not still created any Workspace:
 
-![Workspaces Empty](https://github.com/sitMCella/learn-tool/wiki/images/Workspaces1.png)
+> ![Workspaces Empty](https://github.com/sitMCella/learn-tool/wiki/images/Workspaces1.png)
 
 ## Navigation Bar
 
-The Navigation Bar contans the following buttons: "Workspaces" and "Import".
+The Learn Tool application consists of different spaces, and you can navigate between the spaces using the lateral Navigation Bar.
+
+The Navigation Bar in the Workspaces page contans the following buttons: "Workspaces" and "Import".
 
 The button "Workspaces" redirects the current session to the Workspaces page.
 
@@ -47,7 +47,7 @@ In case that you have used one or more characters not supported in the Workspace
 
 ![Workspace Create Error](https://github.com/sitMCella/learn-tool/wiki/images/Workspace_Create_Error.png)
 
-When the Workspace Create operation completes successfully, a new Workspace will appear in the Workspaces page:
+When the Workspace Create operation completes successfully, a new Workspace will appear in the Workspaces page, on the top of the Workspaces list:
 
 ![Workspace Created](https://github.com/sitMCella/learn-tool/wiki/images/Workspace_Create2.png)
 
@@ -78,3 +78,7 @@ Click on the "Delete" button in order to delete the Workspace:
 When the Workspace Delete operation completes successfully, the Workspace will be removed from the list of Workspaces in the page content:
 
 ![Workspace Deleted](https://github.com/sitMCella/learn-tool/wiki/images/Workspaces1.png)
+
+## Open Cards
+
+The click action on the Workspace card will redirect you to the [Cards](https://github.com/sitMCella/learn-tool/wiki/Card) page.
