@@ -18,8 +18,8 @@ The question and response topics can of course be generalized based on the scope
 
 ## Learn
 
-The Learn process consists of proceeding through a series of Cards, the application will automatically select the next Card to study, and you are required to guess the answer based on the question or sentence in the first face of the Card. As soon as you flip the learn Card, the application will ask you to rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge).
+The Learn process consists of studying a series of Cards, the application will automatically select the next Card to study, and you are required to guess the answer based on the question or sentence in the first face of the Card. As soon as you flip the learn Card, the application will ask you to rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge).
 
-The application makes use of a spaced repetition algorithm, in order to provide you a learning procedure based on your current learning experience. The algorithm follows a set of rules:
+The application makes use of a spaced repetition algorithm, in order to provide you a learning process based on your current learning experience. The algorithm follows a set of rules:
 1. The same Card cannot appear two times or more on the same day.
 2. The Card will be diplayed based on the knowledge aquired: as more knowledge you aquire on a Card, less frequently the Card will be displayed.
