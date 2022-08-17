@@ -20,9 +20,9 @@ Click on the button "Workspaces" or on the button "Cards" in order to pause the 
 
 ### Settings
 
-The Settings page in the Learn space is used for custumizing the font color of the Learn Cards.
+The Settings page in the Learn space is used for custumizing the background and the font color of the Learn Cards.
 
-Click on the "Settings" button from the Navigation Bar. The Settings page will open:
+Click on the "Settings" button from the Navigation Bar. The Settings page will open.
 
 > ![Settings](https://github.com/sitMCella/learn-tool/wiki/images/Learn_Settings.png)
 
@@ -32,7 +32,7 @@ Click on the button "Close" in order to close the Settings page and to return to
 
 On the right side of the page content, next to the title of the "Learn" section, you can find the Learn Action buttons. The Learn Action buttons are used to get access to common actions applied to the Learn procedure.
 
-The only Learn Actions currently available is the "Flip" button, used for flip the Learn Card.
+The only Learn Action currently available is the "Flip" button, used for flip the Learn Card.
 
 ### Flip Learn Card
 
@@ -46,6 +46,6 @@ The same action is available from the Learn Card. Click on the button "Flip" at 
 
 After the "Flip" button has been clicked, the "Flip" action is disabled and the "Rate" action will appear at the bottom of the Learn Card.
 
-Rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge). As soon as you rate the Learn Card, the front face of the next Learn Card will appear:
+Rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge). As soon as you rate the Learn Card, the front face of the next Learn Card will appear.
 
 > ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn3.png)

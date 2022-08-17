@@ -1,22 +1,22 @@
-Learn Tool application makes use of Oauth 2.0 and JWT authentication. Learn Tool supports local authentication and Google authentication.
+Learn Tool application makes use of Oauth 2.0 and JWT authentication. Learn Tool supports the local authentication and the Google authentication.
 
 ## Local Authentication
 
-The local authentication stores the user credentials in the PostgreSQL database, and the passwords are encoded.
+The local authentication stores the user credentials in the local PostgreSQL database, and the passwords are encoded.
 
-The user has to first register in the Learn Tool application. From the initial page, click on the link "Sign up!":
+The user has to first register in the Learn Tool application. From the initial page, click on the link "Sign up!".
 
 > ![Login Local](https://github.com/sitMCella/learn-tool/wiki/images/Login1.png)
 
-Then register the user from the "Sign up to Learn Tool" page:
+Then register the user from the "Sign up to Learn Tool" page.
 
 > ![SignUp Empty](https://github.com/sitMCella/learn-tool/wiki/images/SignUp1.png)
 
-The fields "Name", "Email", and "Password" are required in the login form. Click on the button "Sign Up" in order to register the user:
+The fields "Name", "Email", and "Password" are required in the login form. Click on the button "Sign Up" in order to register the user.
 
 > ![SignUp Fill](https://github.com/sitMCella/learn-tool/wiki/images/SignUp2.png)
 
-After the user has been sucessfully registered, you can authenticate to the Learn Tool application from the Login page:
+After the user has been sucessfully registered, you can authenticate to the Learn Tool application from the Login page.
 
 > ![Login Fill](https://github.com/sitMCella/learn-tool/wiki/images/Login2.png)
 
@@ -28,7 +28,7 @@ Learn Tool supports the Google authentication using Oauth 2.0 and JWT.
 
 Open the Google API console of your Google account: https://console.cloud.google.com/apis/credentials
 
-Create a new OAuth2.0 client ID and specify the following as authorized redirect URL:
+Create a new OAuth2.0 client ID and specify the following as authorized redirect URL.
 
 http://localhost:8080/oauth2/callback/google
 
@@ -38,7 +38,7 @@ Register a new App in the Google OAuth consent screen page. Define the test acco
 
 ### Authenticate with Google
 
-From the login page, click on the button "Log in with Google":
+From the login page, click on the button "Log in with Google".
 
 > ![Login Google](https://github.com/sitMCella/learn-tool/wiki/images/Login1.png)
 
