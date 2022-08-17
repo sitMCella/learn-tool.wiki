@@ -1,6 +1,6 @@
 # Learn Tool
 
-Learn Tool is a web application that aims to improve the study and learning process. Learn Tool consists of an active recall learning tool, and offers a whole range of functionalities, from importing a dataset to create custom cards and workspaces.
+Learn Tool is a web application that aims to improve the learning process. Learn Tool consists of an active recall learning tool, and offers a whole range of functionalities, from importing a dataset to create custom cards and workspaces.
 
 The following documentation describes the concepts and the features of the Learn Tool application.
 
@@ -23,3 +23,7 @@ The [Card](https://github.com/sitMCella/learn-tool/wiki/Card) page describes the
 ## Learn
 
 The [Learn](https://github.com/sitMCella/learn-tool/wiki/Learn) page describes the Learn features.
+
+## Profile
+
+The [Profile](https://github.com/sitMCella/learn-tool/wiki/Profile) page describes the Profile features.

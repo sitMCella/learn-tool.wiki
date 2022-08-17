@@ -1,6 +1,4 @@
-# Card
-
-The Cards page is the entry page in the Cards space. You can move to the Cards page from the [Workspaces](https://github.com/sitMCella/learn-tool/wiki/Workspace) page with the click action on a Workspace card in the Workspaces content page.
+The Cards page is the entry page for the Cards space. You can enter to the Cards page from the [Workspaces](https://github.com/sitMCella/learn-tool/wiki/Workspace) page with the click action on a Workspace card in the Workspaces content page.
 
 > ![Cards](https://github.com/sitMCella/learn-tool/wiki/images/Cards1.png)
 
@@ -12,21 +10,21 @@ The Navigation Bar in the Cards page contans the following buttons: "Workspaces"
 
 The button "Workspaces" redirects the current session to the Workspaces page.
 
-The button "Export" creates a backup Workspace zip file of the current Workspace.
+The button "Export" triggers the Workspace Export procedure, that creates a backup zip file of the current Workspace.
 
 The button "Settings" opens the Cards settings page.
 
 ### Export Workspace
 
-The Export Workspace procedure is a feature used to backup a Workspace in a zip file, that can also be used for sharing Workspaces with other users.
+The Workspace Export procedure is a feature used to backup a Workspace configuration and the Cards in a zip file. This feature can also be used for sharing Workspaces with other users.
 
-Click on the "Export" button from the Navigation Bar, the Export Workspace procedure will create a file named "backup.zip" and will place it in the Downloads directory.
+Click on the "Export" button from the Navigation Bar, the Workspace Export procedure will create a file named "backup.zip" in the Downloads directory.
 
 ### Settings
 
 The Settings page in the Cards space is used for custumizing the font color of the Cards.
 
-Click on the "Settings" button from the Navigation Bar, the Settings page will open:
+Click on the "Settings" button from the Navigation Bar. The Settings page will open:
 
 > ![Settings](https://github.com/sitMCella/learn-tool/wiki/images/Cards_Settings.png)
 
@@ -34,13 +32,13 @@ Click on the button "Close" in order to close the Settings page and to return to
 
 ## Action Buttons
 
-On the right side of the title of the "Cards" section in the page content, you can find the Action buttons. The Action buttons are used to get access to common actions applied to the Cards.
+On the right side of the page content, next to the title of the "Cards" section, you can find the Card Action buttons. The Card Action buttons are used to get access to common actions applied to the Cards.
 
-The Actions currently available are the "Add" button, marked with the "+" sign, used for creating a new Card, and the "Learn" button, used for starting the study procedure.
+The Card Actions currently available are the "Add" button, used for creating a new Card, and the "Learn" button, used for starting the Learn procedure.
 
 ### Create Card
 
-From the Cards page, click on the Add button, marked with the "+" sign. The Card Create form will appear at the top of the Cards list:
+From the Cards page, click on the "Add" button, marked with the "+" sign. The Card Create form will appear at the top of the Cards list:
 
 > ![Card Create Form](https://github.com/sitMCella/learn-tool/wiki/images/Card_Create1.png)
 
@@ -53,10 +51,13 @@ If you select the checkbox "Create reverse Card", the Card Create procedure will
 
 > ![Card Reverse Create Form](https://github.com/sitMCella/learn-tool/wiki/images/Card_Create2.png)
 
+### Learn Card
+
+From the Cards page, click on the "Learn" button. The [Learn](https://github.com/sitMCella/learn-tool/wiki/Learn) page will open and the Learn procedure will start.
+
 ### Search Card
 
-The Card Search bar is available in the header bar of the Cards page. The Card Search procedure is able to search the Cards that contain the searched text inside the question and answer fields of the Cards defined in the Workspace.
-The Card Search feature is able to search a whole word, not substrings:
+The Card Search bar is available in the top bar of the Cards page. The Card Search procedure triggers the search of the Cards that contain the words defined in the text bar. The words will be searched inside the question and answer fields of the Cards. The Card Search procedure will search inside the current Workspace, and can search just the entire word, not substrings:
 
 > ![Card Search](https://github.com/sitMCella/learn-tool/wiki/images/Card_Search1.png)
 
