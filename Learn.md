@@ -42,7 +42,7 @@ The same action is available from the Learn Card. Click on the button "Flip" at 
 
 > ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn2.png)
 
-### Rate Learn Card
+## Rate Learn Card
 
 After the "Flip" button has been clicked, the "Flip" button will be disabled, and the "Rate" action will appear at the bottom of the Learn Card.
 

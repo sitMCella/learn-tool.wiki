@@ -49,7 +49,7 @@ When the Workspace Create operation completes successfully, a new Workspace will
 
 > ![Workspace Created](https://github.com/sitMCella/learn-tool/wiki/images/Workspace_Create2.png)
 
-### Edit Workspace
+## Edit Workspace
 
 After you have imported or created a new Workspace, a Workspace card will show the Workspace name and the action buttons that can be applied on the Workspace.
 

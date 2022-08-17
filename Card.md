@@ -55,7 +55,7 @@ If you select the checkbox "Create reverse Card", the Card Create procedure will
 
 From the Cards page, click on the "Learn" button. The [Learn](https://github.com/sitMCella/learn-tool/wiki/Learn) page will open and the Learn procedure will start.
 
-### Search Card
+## Search Card
 
 The Card Search bar is available in the top bar of the Cards page. The Card Search procedure triggers the search of the Cards that contain the words defined in the search bar.
 
@@ -63,7 +63,7 @@ The application will search the words inside the question and answer fields of t
 
 > ![Card Search](https://github.com/sitMCella/learn-tool/wiki/images/Card_Search1.png)
 
-### Edit Card
+## Edit Card
 
 After you have created a new Card or imported a Workspace, a Card in the content page will show the Card question and answer, and the action buttons that can be applied on the Card.
 
@@ -73,7 +73,7 @@ Click on the "Edit" button on the Card in order to open the Card Edit form.
 
 Click on the button "Update" in order to update the fields of the Card.
 
-### Delete Card
+## Delete Card
 
 After you have created a new Card or imported a Workspace, a Card in the content page will show the Card question and answer, and the action buttons that can be applied on the Card.
 
