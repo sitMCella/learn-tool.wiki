@@ -44,8 +44,10 @@ The same action is available from the Learn Card. Click on the button "Flip" at 
 
 ### Rate Learn Card
 
-After the "Flip" button has been clicked, the "Flip" action is disabled and the "Rate" action will appear at the bottom of the Learn Card.
+After the "Flip" button has been clicked, the "Flip" button will be disabled, and the "Rate" action will appear at the bottom of the Learn Card.
 
-Rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge). As soon as you rate the Learn Card, the front face of the next Learn Card will appear.
+Rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge).
+
+As soon as you rate the Learn Card, the front face of the next Learn Card will appear, and the "Flip" button will be enabled.
 
 > ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn3.png)

@@ -57,7 +57,9 @@ From the Cards page, click on the "Learn" button. The [Learn](https://github.com
 
 ### Search Card
 
-The Card Search bar is available in the top bar of the Cards page. The Card Search procedure triggers the search of the Cards that contain the words defined in the search bar. The application will search the words inside the question and answer fields of the Cards in the current Workspace. The search procedure can search the entire words in the Cards, not substrings.
+The Card Search bar is available in the top bar of the Cards page. The Card Search procedure triggers the search of the Cards that contain the words defined in the search bar.
+
+The application will search the words inside the question and answer fields of the Cards in the current Workspace. The search procedure can search the entire words in the Cards, not substrings.
 
 > ![Card Search](https://github.com/sitMCella/learn-tool/wiki/images/Card_Search1.png)
 

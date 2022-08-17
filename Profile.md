@@ -14,4 +14,4 @@ You can access the Profile page with the click on the button "Profile" in the Pr
 
 The Logout action will logout the user session, and is available with the click on the button "Logout" in the Profile space.
 
-The Logout action will redirect to the Login page.
+The Logout action will also redirect to the Login page.
