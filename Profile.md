@@ -10,7 +10,7 @@ You can access the Profile page with the click on the button "Profile" in the Pr
 
 > ![Profile](https://github.com/sitMCella/learn-tool/wiki/images/Profile.png)
 
-### Logout
+## Logout
 
 The Logout action will logout the user session, and is available with the click on the button "Logout" in the Profile space.
 
