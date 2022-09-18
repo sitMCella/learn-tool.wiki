@@ -46,7 +46,7 @@ The Skip action will prevent you to see the back face of the current Learn Card 
 
 From the Learn page, click on the button "Flip" at the bottom of the Learn Card, in order to show both the front face and the back face of the Learn Card.
 
-The "Skip" button will be disabled and the "Rate"  when the "Flip" button has been clicked.
+The "Skip" button will be disabled and the "Rate" button will be enabled when the "Flip" button has been clicked.
 
 > ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn2.png)
 
