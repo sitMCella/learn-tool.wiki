@@ -48,7 +48,7 @@ From the Learn page, click on the button "Flip" at the bottom of the Learn Card,
 
 The "Skip" button will be disabled and the "Rate" button will be enabled when the "Flip" button has been clicked.
 
-> ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn2.png)
+> ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn3.png)
 
 ## Rate Learn Card
 
@@ -58,4 +58,4 @@ Rate your knowledge of the Card from 1 (no knowledge) to 5 (complete knowledge).
 
 As soon as you rate the Learn Card, the front face of the next Learn Card will appear, and the "Skip" and "Flip" button will be enabled.
 
-> ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn3.png)
+> ![Learn Back](https://github.com/sitMCella/learn-tool/wiki/images/Learn2.png)
