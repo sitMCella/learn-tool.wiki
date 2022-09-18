@@ -6,7 +6,7 @@ The Cards page is the entry page for the Cards space. You can enter to the Cards
 
 The Learn Tool application consists of different spaces, and you can navigate between the spaces using the lateral Navigation Bar.
 
-The Navigation Bar in the Cards page contans the following buttons: "Workspaces", "Export", and "Settings".
+The Navigation Bar in the Cards space contans the following buttons: "Workspaces", "Export", and "Settings".
 
 The button "Workspaces" redirects the current session to the Workspaces page.
 

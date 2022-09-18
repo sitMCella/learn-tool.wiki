@@ -6,7 +6,7 @@ After the first login, you are redirected to the Workspaces page. This page will
 
 The Learn Tool application consists of different spaces, and you can navigate between the spaces using the lateral Navigation Bar.
 
-The Navigation Bar in the Workspaces page contans the following buttons: "Workspaces" and "Import".
+The Navigation Bar in the Workspaces space contans the following buttons: "Workspaces" and "Import".
 
 The button "Workspaces" redirects the current session to the Workspaces page.
 
